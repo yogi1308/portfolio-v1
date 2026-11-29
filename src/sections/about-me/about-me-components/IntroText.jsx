@@ -14,7 +14,7 @@ export default function IntroText() {
         Systems, and Data Science (especially Sports Analytics).
         <p className={`medium-font`}>
           When I am not working most of my time goes in my .dotfiles and playing
-          with my neovim config, exploring cool projects, trying out tools and
+          with my configs, exploring cool projects, trying out tools and
           interesting projects.
         </p>
       </p>
