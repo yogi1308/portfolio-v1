@@ -36,6 +36,20 @@
     margin-bottom: 0px;
 }
 
+.aboutMeLayout {
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.aboutMeLayout > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.aboutMeLayout > :last-child {
+  flex: 0 0 auto;
+}
+
 .floatingParticlesBackground {
   position: absolute;
   top: 0;
@@ -46,9 +60,10 @@
   pointer-events: none; /* Optional: prevents it from blocking clicks */
 }
 
-@media  (max-width: 1080px) {
-  .aboutMeContent {
+@media (max-width: 1080px) {
+  .aboutMeLayout {
     flex-direction: column;
+    align-items: stretch;
   }
 }
 

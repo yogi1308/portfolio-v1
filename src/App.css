@@ -102,3 +102,14 @@ span.my-custom-cursor {
         font-size: 0.8rem;
     }
 }
+
+@keyframes pop {
+    0%, 100% { transform: scale(1); }
+    30% { transform: scale(0.9); }
+    65% { transform: scale(1.05); }
+}
+
+.pop:hover,
+.pop:focus-visible {
+    animation: pop 0.4s ease-in-out;
+}
