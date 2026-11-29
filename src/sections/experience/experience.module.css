@@ -30,6 +30,7 @@
 
 .experienceCardsContainer {
     gap: 2rem;
+    width: 100%;
 }
 
 /* Background canvas wrapper to sit behind content */
