@@ -1,30 +1,44 @@
-import java from "../../../assets/logos/javaLogo.svg";
-import python from "../../../assets/logos/pythonLogo.svg";
-import html from "../../../assets/logos/htmlLogo.svg";
-import css from "../../../assets/logos/cssLogo.svg";
-import javascript from "../../../assets/logos/javascriptLogo.svg";
-import git from "../../../assets/logos/gitLogo.svg";
-import nodejs from "../../../assets/logos/nodejsLogo.svg";
-import expressjs from "../../../assets/logos/expressjsLogo.svg";
-import reactjs from "../../../assets/logos/reactjsLogo.svg";
-import postgressql from "../../../assets/logos/postgressqlLogo.svg";
-import tailwind from "../../../assets/logos/tailwindLogo.svg";
-import linux from "../../../assets/logos/linuxLogo.svg";
+import {
+  C as CIcon,
+  CPlusplus as CppIcon,
+  GitIcon as GitIcon,
+  GithubActions as GithubActionsIcon,
+  Jest as JestIcon,
+  MicrosoftAzure as AzureIcon,
+  NodejsIcon as NodeIcon,
+  Postgresql as PostgreSQLIcon,
 
+  Python as PythonIcon,
+  TailwindIcon as TailwindIcon,
+  TypescriptIcon as TypeScriptIcon,
+  _React as ReactIcon,
+  Java as JavaIcon,
+  BashIcon as BashIcon,
+  NextjsIcon as NextjsIcon,
+} from "@dev.icons/react";
+import expressLogo from "../../../assets/logos/expressjsLogo.svg";
+import linuxLogo from "../../../assets/logos/linuxLogo.svg";
+import PrismaLogo from "../../../assets/logos/PrismaLogo.jsx";
+import CMakeLogo from "../../../assets/logos/cmakeLogo.jsx";
 
 export const skills = [
-  // Asymmetric mix that fills a square grid
-  {name: "JavaScript", logo: javascript, vertSpan: "vert3", horizSpan: "horiz2"},
-  {name: "ReactJS", logo: reactjs, vertSpan: "vert2", horizSpan: "horiz3"},
-  {name: "Python", logo: python, vertSpan: "vert2", horizSpan: "horiz2"},
-  {name: "NodeJS", logo: nodejs, vertSpan: "vert3", horizSpan: "horiz2"},
-  {name: "HTML", logo: html, vertSpan: "vert2", horizSpan: "horiz2"},
-  {name: "CSS", logo: css, vertSpan: "vert2", horizSpan: "horiz3"},
-  {name: "Git", logo: git, vertSpan: "vert2", horizSpan: "horiz2"},
-  {name: "PostgresSQL", logo: postgressql, vertSpan: "vert2", horizSpan: "horiz2"},
-  {name: "Java", logo: java, vertSpan: "vert3", horizSpan: "horiz3"},
-  {name: "TailWind", logo: tailwind, vertSpan: "vert3", horizSpan: "horiz2"},
-  {name: "ExpressJS", logo: expressjs, vertSpan: "vert2", horizSpan: "horiz2"},
-  {name: "Linux", logo: linux, vertSpan: "vert2", horizSpan: "horiz2"},
+  { name: "NodeJS", icon: NodeIcon, size: 1.5 },
+  { name: "Git", icon: GitIcon, size: 1.5 },
+  { name: "C", icon: CIcon, size: 2 },
+  { name: "Prisma", icon: PrismaLogo, size: 1 },
+  { name: "C++", icon: CppIcon, size: 1.5 },
+  { name: "Jest", icon: JestIcon, size: 1.5 },
+  { name: "TypeScript", icon: TypeScriptIcon, size: 2 },
+  { name: "PostgreSQL", icon: PostgreSQLIcon, size: 1.5 },
+  { name: "Tailwind", icon: TailwindIcon, size: 1 },
+  { name: "ExpressJS", logo: expressLogo, size: 1 },
+  { name: "GitHub Actions", icon: GithubActionsIcon, size: 1.5 },
+  { name: "Python", icon: PythonIcon, size: 2 },
+  { name: "Linux", logo: linuxLogo, size: 1.5 },
+  { name: "Azure", icon: AzureIcon, size: 1.5 },
+  { name: "Bash", icon: BashIcon, size: 1 },
+  { name: "ReactJS", icon: ReactIcon, size: 1.5 },
+  { name: "Java", icon: JavaIcon, size: 1.5 },
+  { name: "CMake", icon: CMakeLogo, size: 1 },
+  { name: "NextJS", icon: NextjsIcon, size: 1.5 },
 ];
-
