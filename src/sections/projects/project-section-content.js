@@ -1,15 +1,5 @@
-import weatherAppThmbnail from "../../assets/images/weather-app-thumbnail.png";
-import shoppingCartThumbnail from "../../assets/images/sneaker-shopping-cart.png";
-import cvAppThumbnail from "../../assets/images/cv-app-thumbnail.png";
-import memoryCardGameThumbanil from "../../assets/images/memory-card-game-thumbnail.png";
 import battleshipThumbnail from "../../assets/images/battleship-thumbnail.png";
-import toDoThumbnail from "../../assets/images/to-do-thumbnail.png";
-import libraryThumbnail from "../../assets/images/library-thumbnail.png";
-import restaurantPageThumbnail from "../../assets/images/restaurant-page-thumbnail.png";
-import libraryInventoryApp from "../../assets/images/library-inventory-app.png";
-import cliArtThumbnail from "../../assets/images/cli-art-thumbnail.png";
 import basicDriveThumbnail from "../../assets/images/basic-drive-thumbnail.png";
-import shellScriptThumbnail from "../../assets/images/git-gemini-shell-script.png";
 import portfolioTUIThumbnail from "../../assets/images/portfolio-tui-thumbnail.png";
 import nbaNetworkThumbnail from "../../assets/images/nba-network-thunmbnail.png";
 import teejThumbnail from "../../assets/images/teej-thumbnail.png";
@@ -74,14 +64,14 @@ export let projectsContent = [
     time: "January 2026",
     type: "Personal Project",
     thumbnail: portfolioTUIThumbnail,
-    stack: "C++, CMake, Microsoft Azure, Github Actions",
+    stack: "C++, CMake, Oracle, Github Actions",
     src: "https://github.com/yogi1308/terminal-dot-portfolio-TUI",
     preview: "ssh portfolio@shreetejhadge.dev",
     projectDetails: [
       "Developed an interactive Terminal User Interface (TUI) portfolio using C++ and the FTXUI library, featuring keyboard-driven navigation and a responsive layout.",
-      "Made the TUI accessible globally by serving it via ssh and hosting it on a custom configured Microsoft Azure Virtual Machine",
+      "Made the TUI accessible globally by serving it via ssh and hosting it on a custom configured Oracle Virtual Machine",
       "Integrated a functional contact form with input validation and asynchronous message dispatching using cURL.",
-      "Configured GitHub Actions to automatically build the C++/CMake binary and deploy updates to the Azure VM on push, ensuring the live SSH-accessible portfolio stays up to date.",
+      "Configured GitHub Actions to automatically build the C++/CMake binary and deploy updates to the Oracle VM on push, ensuring the live SSH-accessible portfolio stays up to date.",
     ],
   },
   {

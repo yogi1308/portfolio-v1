@@ -12,11 +12,11 @@ export default function IntroText() {
         studying about machine learning while doing some web dev from time to
         time. I am also highly interested in Systems Programming, Embedded
         Systems, and Data Science (especially Sports Analytics).
-        <p className={`medium-font`}>
-          When I am not working most of my time goes in my .dotfiles and playing
-          with my configs, exploring cool projects, trying out tools and
-          interesting projects.
-        </p>
+      </p>
+      <p className={`medium-font`}>
+        When I am not working most of my time goes in my .dotfiles and playing
+        with my configs, exploring cool projects, trying out tools and
+        interesting projects.
       </p>
       <p className={`medium-font`}>
         Apart from that when I'm not on my computer, I spend my time swimming,

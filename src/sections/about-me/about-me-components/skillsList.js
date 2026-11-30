@@ -4,7 +4,7 @@ import {
   GitIcon as GitIcon,
   GithubActions as GithubActionsIcon,
   Jest as JestIcon,
-  MicrosoftAzure as AzureIcon,
+
   NodejsIcon as NodeIcon,
   Postgresql as PostgreSQLIcon,
 
@@ -18,6 +18,7 @@ import {
 } from "@dev.icons/react";
 import expressLogo from "../../../assets/logos/expressjsLogo.svg";
 import linuxLogo from "../../../assets/logos/linuxLogo.svg";
+import oracleLogo from "../../../assets/logos/oracleLogo.svg";
 import PrismaLogo from "../../../assets/logos/PrismaLogo.jsx";
 import CMakeLogo from "../../../assets/logos/cmakeLogo.jsx";
 
@@ -35,7 +36,7 @@ export const skills = [
   { name: "GitHub Actions", icon: GithubActionsIcon, size: 1.5 },
   { name: "Python", icon: PythonIcon, size: 2 },
   { name: "Linux", logo: linuxLogo, size: 1.5 },
-  { name: "Azure", icon: AzureIcon, size: 1.5 },
+  { name: "Oracle", logo: oracleLogo, size: 1.5 },
   { name: "Bash", icon: BashIcon, size: 1 },
   { name: "ReactJS", icon: ReactIcon, size: 1.5 },
   { name: "Java", icon: JavaIcon, size: 1.5 },

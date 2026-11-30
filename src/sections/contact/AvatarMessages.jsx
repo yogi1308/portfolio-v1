@@ -98,7 +98,7 @@ export default function AvatarMessage() {
           <div>|</div>
         </div>
       </div>
-      <div classname={`${styles.thatsMeAndAvatar}`} id={'thatsMeAndAvatar'} >
+      <div className={`${styles.thatsMeAndAvatar}`} id={'thatsMeAndAvatar'} >
         <span className={styles.thatsMe}>That's Me {'--------⟩'}</span>
         <span className={styles.avatarGuy}>🧑‍💻</span>
       </div>
