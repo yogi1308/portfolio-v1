@@ -44,7 +44,7 @@ export let projectsContent = [
     ],
   },
   {
-    name: "Basic Google Clone",
+    name: "Google Drive Clone",
     projectLink: "https://file-uploader-orpin.vercel.app",
     time: "December 2025",
     type: "Personal Project",
