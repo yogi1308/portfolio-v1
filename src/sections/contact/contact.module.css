@@ -73,6 +73,11 @@ textarea {
 
 .contactSection > form {transform: translateX(2px);}
 
+.thankYouMessageAndSendAnotherMessageButton {
+    gap: 1.5rem;
+    width: fit-content;
+}
+
 @media (max-width: 610px) {
     .contactSection h2 div {transform: translate(1px, -15px);}
 }
